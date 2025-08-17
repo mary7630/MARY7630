@@ -1,4 +1,5 @@
-## Hi there 👋
+## Welcome to my profile ##
+**working on Github**
 
 <!--
 **mary7630/MARY7630** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
